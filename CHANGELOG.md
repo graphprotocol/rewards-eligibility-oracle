@@ -5,6 +5,20 @@ All notable changes to the Rewards Eligibility Oracle project will be documented
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.4.16](https://github.com/graphprotocol/rewards-eligibility-oracle/compare/v0.4.15...v0.4.16) (2026-12-08)
+
+
+### Changed
+
+* **deps:** Bump the python-dependencies group with 3 updates ([#204](https://github.com/graphprotocol/rewards-eligibility-oracle/issues/204)) ([45a4fdb](https://github.com/graphprotocol/rewards-eligibility-oracle/commit/45a4fdb2674edfdf71e312582739406edc553174))
+* **deps:** Bump types-pytz from 2026.6.0.20261031 to 2026.6.0.20261202 ([#205](https://github.com/graphprotocol/rewards-eligibility-oracle/issues/205)) ([b16732e](https://github.com/graphprotocol/rewards-eligibility-oracle/commit/b16732e8c00d1f255b482cf0b0b7fdcbc70371a1))
+* lower the example GRT_PER_SUBGRAPH to 3,000,000 ([#207](https://github.com/graphprotocol/rewards-eligibility-oracle/issues/207)) ([378acb5](https://github.com/graphprotocol/rewards-eligibility-oracle/commit/378acb58c6456839a8de4801fbf15fcdbafa5fe6))
+
+
+### Documentation
+
+* make 1 per 3M GRT active and announce 1 per 2M GRT ([#206](https://github.com/graphprotocol/rewards-eligibility-oracle/issues/206)) ([cf29e60](https://github.com/graphprotocol/rewards-eligibility-oracle/commit/cf29e60f24285b9708162e55b4d6ff5f1d73eb9c))
+
 ## [0.4.15](https://github.com/graphprotocol/rewards-eligibility-oracle/compare/v0.4.14...v0.4.15) (2026-11-18)
 
 

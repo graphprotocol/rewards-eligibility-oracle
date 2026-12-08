@@ -10,7 +10,7 @@ This document defines the requirements an Indexer must meet to be eligible for i
 
 | Upcoming Requirement | Justification | Date Requirement Will Be Updated/Introduced (YYYY-MM-DD) |
 |----------------------|---------------|----------------------------------------------------------|
-| **Example Requirement:** | This is a placeholder for future criteria. Watch this space to stay informed. We will also announce upcoming requirements via official channels. | `YYYY-MM-DD` |
+| **Subgraph Coverage, Stage 3:** The stake-scaled subgraph minimum will rise from 1 subgraph per 3M GRT to **1 subgraph per 2M GRT** of total stake (rounded up). To be active, an indexer must serve at least 1 qualifying query on each of at least **10 subgraphs**, or 1 subgraph per 2M GRT of total stake, whichever is greater. Only indexers with more than **20M GRT** of total stake will need more than 10 subgraphs. Indexers still need **5+ active days** in a given **28 day** period. From that date, each daily run checks every day still in the 28 day window against the indexer's new minimum, including days before 2027-01-19. See [How the Stake-Scaled Subgraph Minimum Works](#how-the-stake-scaled-subgraph-minimum-works) for how total stake is measured and for examples. | Indexing rewards depend on stake, so the indexers that receive the most rewards should do the most work. | 2027-01-19 |
 
 > **Note**:
 > We will typically allow a 14 day window after announcing a change before it goes live.
@@ -64,19 +64,21 @@ Total stake is the GRT the indexer has provisioned to the SubgraphService plus t
 
 The count is of subgraphs the indexer **serves qualifying queries on**, not subgraphs it has synced. Not every synced subgraph receives queries every day, so plan sync capacity with headroom above your number.
 
-This is Stage 2, which replaced Stage 1's rate of 1 subgraph per 4M GRT on 2026-12-08. The minimum will keep rising in stages towards a long-term target of **1 qualifying subgraph per 1M GRT** of total stake, keeping the minimum of 10. Each later stage will be announced separately in the [Upcoming Eligibility Criteria](#upcoming-eligibility-criteria) table, with at least 14 days' notice and the data from the stage before it.
+This is Stage 2, which replaced Stage 1's rate of 1 subgraph per 4M GRT on 2026-12-08. The minimum will keep rising in stages towards a long-term target of **1 qualifying subgraph per 1M GRT** of total stake, keeping the minimum of 10. Stage 3, 1 subgraph per 2M GRT from 2027-01-19, is listed in the [Upcoming Eligibility Criteria](#upcoming-eligibility-criteria) table. Each stage after that will be announced there separately, with at least 14 days' notice and the data from the stage before it.
 
-The examples below show the requirement at Stage 2, active since 2026-12-08, and at the long-term target, whose date is not yet set.
+The examples below show the requirement at Stage 2, active since 2026-12-08, at Stage 3, from 2027-01-19, and at the long-term target, whose date is not yet set.
 
-| Total stake | Stage 2, active since 2026-12-08 (1 per 3M GRT) | Long-term target, reached in later stages (1 per 1M GRT) |
-|-------------|-------------------------------------------------|----------------------------------------------------------|
-| 10M GRT | 10 / 3 = 3.33, rounded up to 4, so the minimum of 10 applies | 10 |
-| 30M GRT | 30 / 3 = 10 | 30 |
-| 31M GRT | 31 / 3 = 10.33, rounded up to 11 | 31 |
-| 40M GRT | 40 / 3 = 13.33, rounded up to 14 | 40 |
-| 50M GRT | 50 / 3 = 16.67, rounded up to 17 | 50 |
-| 100M GRT | 100 / 3 = 33.33, rounded up to 34 | 100 |
-| 200M GRT | 200 / 3 = 66.67, rounded up to 67 | 200 |
+| Total stake | Stage 2, active since 2026-12-08 (1 per 3M GRT) | Stage 3, from 2027-01-19 (1 per 2M GRT) | Long-term target, reached in later stages (1 per 1M GRT) |
+|-------------|-------------------------------------------------|-----------------------------------------|----------------------------------------------------------|
+| 10M GRT | 10 / 3 = 3.33, rounded up to 4, so the minimum of 10 applies | 10 | 10 |
+| 20M GRT | 20 / 3 = 6.67, rounded up to 7, so the minimum of 10 applies | 10 | 20 |
+| 21M GRT | 21 / 3 = 7, so the minimum of 10 applies | 11 | 21 |
+| 30M GRT | 30 / 3 = 10 | 15 | 30 |
+| 31M GRT | 31 / 3 = 10.33, rounded up to 11 | 16 | 31 |
+| 40M GRT | 40 / 3 = 13.33, rounded up to 14 | 20 | 40 |
+| 50M GRT | 50 / 3 = 16.67, rounded up to 17 | 25 | 50 |
+| 100M GRT | 100 / 3 = 33.33, rounded up to 34 | 50 | 100 |
+| 200M GRT | 200 / 3 = 66.67, rounded up to 67 | 100 | 200 |
 
 ---
 

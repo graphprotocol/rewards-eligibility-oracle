@@ -10,11 +10,11 @@ pytz==2026.6
 tenacity==9.2.1
 
 # Google Cloud BigQuery for data processing
-google-cloud-bigquery==3.47.0
-bigframes==2.53.0
+google-cloud-bigquery==3.47.1
+bigframes==2.54.0
 
 # Data processing and validation
-pandas==3.1.1
+pandas==3.1.2
 pandera==0.36.0
 numpy==2.5.5
 

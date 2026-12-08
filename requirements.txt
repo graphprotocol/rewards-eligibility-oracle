@@ -36,7 +36,7 @@ pytest-cov==7.1.0
 pytest-mock==3.17.0
 pytest-snapshot==0.9.0
 mypy==2.4.1
-types-pytz==2026.6.0.20261031
+types-pytz==2026.6.0.20261202
 types-requests==2.33.0.20261030
 
 # Linting and formatting

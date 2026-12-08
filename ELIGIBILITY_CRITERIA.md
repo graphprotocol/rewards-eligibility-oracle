@@ -64,12 +64,12 @@ Total stake is the GRT the indexer has provisioned to the SubgraphService plus t
 
 The count is of subgraphs the indexer **serves qualifying queries on**, not subgraphs it has synced. Not every synced subgraph receives queries every day, so plan sync capacity with headroom above your number.
 
-This is Stage 2, which replaced Stage 1's rate of 1 subgraph per 4M GRT on 2026-12-08. The minimum will keep rising in stages towards a long-term target of **1 qualifying subgraph per 1M GRT** of total stake, keeping the minimum of 10. Stage 3, 1 subgraph per 2M GRT from 2027-01-19, is listed in the [Upcoming Eligibility Criteria](#upcoming-eligibility-criteria) table. Each stage after that will be announced there separately, with at least 14 days' notice and the data from the stage before it.
+This is Stage 2, which replaced Stage 1's rate of 1 subgraph per 4M GRT. The minimum will keep rising in stages towards a long-term target of **1 qualifying subgraph per 1M GRT** of total stake, keeping the minimum of 10. Stage 3, 1 subgraph per 2M GRT from 2027-01-19, is listed in the [Upcoming Eligibility Criteria](#upcoming-eligibility-criteria) table. Each stage after that will be announced there separately, with at least 14 days' notice and the data from the stage before it.
 
-The examples below show the requirement at Stage 2, active since 2026-12-08, at Stage 3, from 2027-01-19, and at the long-term target, whose date is not yet set.
+The examples below show the requirement at Stage 2, at Stage 3 from 2027-01-19, and at the long-term target, whose date is not yet set.
 
-| Total stake | Stage 2, active since 2026-12-08 (1 per 3M GRT) | Stage 3, from 2027-01-19 (1 per 2M GRT) | Long-term target, reached in later stages (1 per 1M GRT) |
-|-------------|-------------------------------------------------|-----------------------------------------|----------------------------------------------------------|
+| Total stake | Stage 2, active now (1 per 3M GRT) | Stage 3, from 2027-01-19 (1 per 2M GRT) | Long-term target, reached in later stages (1 per 1M GRT) |
+|-------------|------------------------------------|-----------------------------------------|----------------------------------------------------------|
 | 10M GRT | 10 / 3 = 3.33, rounded up to 4, so the minimum of 10 applies | 10 | 10 |
 | 20M GRT | 20 / 3 = 6.67, rounded up to 7, so the minimum of 10 applies | 10 | 20 |
 | 21M GRT | 21 / 3 = 7, so the minimum of 10 applies | 11 | 21 |

@@ -10,7 +10,7 @@ pytz==2026.6
 tenacity==9.2.1
 
 # Google Cloud BigQuery for data processing
-google-cloud-bigquery==3.47.1
+google-cloud-bigquery==3.47.2
 bigframes==2.54.0
 
 # Data processing and validation
@@ -40,4 +40,4 @@ types-pytz==2026.6.0.20261202
 types-requests==2.33.0.20261030
 
 # Linting and formatting
-ruff==0.17.6
+ruff==0.17.7
